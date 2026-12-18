@@ -1,0 +1,25 @@
+{
+  "name": "social140-graph",
+  "version": "0.1.0",
+  "description": "Génère un graphe Graphviz des abonnements Social140 depuis MongoDB",
+  "main": "generate-graph.js",
+  "scripts": {
+    "start": "node generate-graph.js",
+    "graph": "node generate-graph.js graph.dot",
+    "graph:svg": "dot -Tsvg graph.dot -o graph.svg",
+    "graph:png": "dot -Tpng graph.dot -o graph.png"
+  },
+  "keywords": [
+    "social140",
+    "graphviz",
+    "mongodb",
+    "graph"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mongodb": "^7.10.1"
+  }
+}

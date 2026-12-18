@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+graph.dot
+graph.svg
+graph.png
+graph_*.dot
+graph_*.svg
+graph_*.png
+exports/
+*.log
+.DS_Store
